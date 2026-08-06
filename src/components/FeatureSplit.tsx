@@ -11,8 +11,8 @@ interface FeatureSplitProps {
   title: string;
   paragraph: string;
   href: string;
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
 }
 
 export default function FeatureSplit({
@@ -32,20 +32,22 @@ export default function FeatureSplit({
       }`}
     >
       <div className="w-full md:w-[50%]">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.7, ease: "easeOut" }}
-        >
-          <Image
-            src={image}
-            alt={imageAlt}
-            width={1172}
-            height={780}
-            className={`w-full ${grayscale ? "grayscale" : ""}`}
-          />
-        </motion.div>
+        {image && (
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+          >
+            <Image
+              src={image}
+              alt={imageAlt ?? ""}
+              width={1172}
+              height={780}
+              className={`w-full ${grayscale ? "grayscale" : ""}`}
+            />
+          </motion.div>
+        )}
       </div>
 
       <div className="w-full md:w-[50%]">

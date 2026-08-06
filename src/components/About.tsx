@@ -32,16 +32,6 @@ export default function About() {
                 height={1067}
                 className="relative z-[1] w-full grayscale"
               />
-              <div className="absolute inset-0 z-[2] flex items-center justify-center">
-                <div className="bg-white px-10 py-8 text-center sm:px-[50px] sm:py-10 md:px-[76px] md:py-[76px]">
-                  <div className="text-[70px] leading-[80px] text-ink sm:text-[110px] sm:leading-[130px] md:text-[140px] md:leading-[150px]">
-                    17
-                  </div>
-                  <div className="mt-2 text-[12px] font-normal tracking-[4px] text-body uppercase sm:mt-5 sm:text-[14px] sm:tracking-[5px]">
-                    Years of experience
-                  </div>
-                </div>
-              </div>
             </div>
           </motion.div>
         </div>

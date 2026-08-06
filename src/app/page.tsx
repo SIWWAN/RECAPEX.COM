@@ -27,8 +27,6 @@ export default function Home() {
             title="Nordic facts"
             paragraph="Over the past two decades, we at RECAPEX have been involved in establishing offerings in the Nordic region, often with technology playing a big part. We have been on all sides of the table, from representing the incumbent wanting to protect their home market, to investing in - or being - the entrepreneur challenging the established structure or working with the international technology player with ambitions in the Nordic region."
             href="/nordic-facts"
-            image="/images/nordic-facts-photo.png"
-            imageAlt="Nordic facts"
           />
           <FeatureSplit
             reverse
