@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #121217;
+  --color-ink-2: #212127;
+  --color-ink-3: #292931;
+  --color-body: #818187;
+  --color-body-light: #b7b7bf;
+  --color-muted: #919197;
+  --color-muted-2: #717177;
+  --color-muted-3: #767676;
+  --color-border: #dfdfdf;
+  --color-border-2: #ededed;
+  --color-hover-fill: #414147;
+  --font-sans: var(--font-roboto);
+  --font-serif: var(--font-playfair);
+  --container-page: 1200px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500;
+}
+
+h1 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 38px;
+  line-height: 44px;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 32px;
+  line-height: 36px;
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+h4 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+p {
+  color: var(--color-body);
+  margin-bottom: 10px;
+  font-family: var(--font-playfair), serif;
+  font-size: 15px;
+  line-height: 26px;
+}
+
+@media (max-width: 767px) {
+  h1 {
+    font-size: 32px;
+    line-height: 38px;
+  }
+}
+
+@media (max-width: 479px) {
+  h1 {
+    font-size: 26px;
+    line-height: 34px;
+  }
+}
