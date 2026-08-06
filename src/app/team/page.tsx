@@ -35,12 +35,6 @@ const TEAM = [
     role: "Partner",
     bio: "The computer software geek and wizard that turned businessman and investor.",
   },
-  {
-    photo: "/images/team/cathrine-siwers.png",
-    name: "Cathrine Siwers",
-    role: "Partner",
-    bio: "A senior financial executive combining the experience from entrepreneurial, investor and corporate environments.",
-  },
 ];
 
 export default function TeamPage() {
