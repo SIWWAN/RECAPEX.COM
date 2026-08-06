@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "@/components/Img";
 import { motion } from "framer-motion";
 
 export default function Contact() {
@@ -34,24 +35,54 @@ export default function Contact() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col">
-              <input
-                type="text"
-                required
-                placeholder="Enter your name"
-                className="mb-[10px] h-[55px] border-0 border-b border-[#dce7e9] bg-[url('/images/icon-user.svg')] bg-[length:17px] bg-[15px_center] bg-no-repeat pl-[45px] text-[14px] shadow-[14px_14px_50px_-20px_rgba(0,0,0,0.05)] outline-none transition-colors focus:border-black"
-              />
-              <input
-                type="email"
-                required
-                placeholder="Enter your email"
-                className="mb-[10px] h-[55px] border-0 border-b border-[#dce7e9] bg-[url('/images/icon-email.svg')] bg-[length:18px] bg-[15px_center] bg-no-repeat pl-[45px] text-[14px] shadow-[14px_14px_50px_-20px_rgba(0,0,0,0.05)] outline-none transition-colors focus:border-[#fc493e]"
-              />
-              <textarea
-                required
-                placeholder="Enter your message"
-                rows={4}
-                className="mb-[10px] resize-none border-0 border-b border-[#dce7e9] bg-[url('/images/icon-paper-plane.svg')] bg-[length:18px] bg-[15px_17px] bg-no-repeat pt-[15px] pb-[50px] pl-[45px] text-[14px] shadow-[14px_14px_50px_-20px_rgba(0,0,0,0.05)] outline-none transition-colors focus:border-black"
-              />
+              <div className="relative mb-[10px]">
+                <Image
+                  src="/images/icon-user.svg"
+                  alt=""
+                  width={17}
+                  height={17}
+                  className="pointer-events-none absolute left-[15px] top-1/2 -translate-y-1/2"
+                />
+                <input
+                  type="text"
+                  required
+                  placeholder="Enter your name"
+                  className="h-[55px] w-full border-0 border-b border-[#dce7e9] pl-[45px] text-[14px] shadow-[14px_14px_50px_-20px_rgba(0,0,0,0.05)] outline-none transition-colors focus:border-black"
+                />
+              </div>
+
+              <div className="relative mb-[10px]">
+                <Image
+                  src="/images/icon-email.svg"
+                  alt=""
+                  width={18}
+                  height={18}
+                  className="pointer-events-none absolute left-[15px] top-1/2 -translate-y-1/2"
+                />
+                <input
+                  type="email"
+                  required
+                  placeholder="Enter your email"
+                  className="h-[55px] w-full border-0 border-b border-[#dce7e9] pl-[45px] text-[14px] shadow-[14px_14px_50px_-20px_rgba(0,0,0,0.05)] outline-none transition-colors focus:border-[#fc493e]"
+                />
+              </div>
+
+              <div className="relative mb-[10px]">
+                <Image
+                  src="/images/icon-paper-plane.svg"
+                  alt=""
+                  width={18}
+                  height={18}
+                  className="pointer-events-none absolute left-[15px] top-[17px]"
+                />
+                <textarea
+                  required
+                  placeholder="Enter your message"
+                  rows={4}
+                  className="w-full resize-none border-0 border-b border-[#dce7e9] pt-[15px] pb-[50px] pl-[45px] text-[14px] shadow-[14px_14px_50px_-20px_rgba(0,0,0,0.05)] outline-none transition-colors focus:border-black"
+                />
+              </div>
+
               <div className="mt-[15px] flex flex-col items-center justify-between">
                 <button
                   type="submit"

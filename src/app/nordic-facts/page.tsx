@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image from "@/components/Img";
 import Navigation from "@/components/Navigation";
 import SubHero from "@/components/SubHero";
 import StatBlock from "@/components/StatBlock";

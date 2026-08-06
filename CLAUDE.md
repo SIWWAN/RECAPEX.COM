@@ -52,6 +52,7 @@
 - Do not stop after one screenshot pass
 - Do not use `transition-all`
 - Do not use default Tailwind blue/indigo as primary color
+- We are syncing all the changes to GitHub. But when I'm making changes with you here, we are always going to test on the local host until I tell you explicitly to push that to GitHub or commit those changes to GitHub
 
 <!-- BEGIN:nextjs-agent-rules -->
 

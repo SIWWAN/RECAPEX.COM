@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/Img";
 import { motion } from "framer-motion";
 
 interface InspirationCardProps {

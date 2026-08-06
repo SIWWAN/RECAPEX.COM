@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/Img";
 
 const CLIENTS = [
   { src: "/images/clients/matchcom.png", alt: "Match.com" },

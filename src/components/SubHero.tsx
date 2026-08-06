@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
+import { BASE_PATH } from "@/lib/basePath";
 
 interface SubHeroProps {
   eyebrow: string;
@@ -13,8 +14,7 @@ export default function SubHero({ eyebrow, title }: SubHeroProps) {
     <section
       className="relative flex min-h-[420px] items-center justify-center bg-[#f1f1f7] bg-cover bg-center bg-fixed px-6 pt-[100px] text-center md:min-h-[700px]"
       style={{
-        backgroundImage:
-          "linear-gradient(to top, #fff, rgba(255,255,255,0.77)), url(/images/sub-banner-bg.jpg)",
+        backgroundImage: `linear-gradient(to top, #fff, rgba(255,255,255,0.77)), url(${BASE_PATH}/images/sub-banner-bg.jpg)`,
       }}
     >
       <motion.div
