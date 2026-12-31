@@ -40,6 +40,15 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <button
+                type="button"
+                data-cookie-settings
+                className="cursor-pointer text-[15px] font-medium text-body transition-colors hover:text-ink-2"
+              >
+                Cookies
+              </button>
+            </li>
           </ul>
         </div>
 
