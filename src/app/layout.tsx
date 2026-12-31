@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Roboto, Playfair_Display } from "next/font/google";
+import Script from "next/script";
+import { BASE_PATH } from "@/lib/basePath";
 import "./globals.css";
 
 const roboto = Roboto({
@@ -33,7 +35,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${roboto.variable} ${playfair.variable}`}>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {children}
+        <Script src={`${BASE_PATH}/analytics.js`} strategy="afterInteractive" />
+      </body>
     </html>
   );
 }
